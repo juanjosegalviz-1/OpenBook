@@ -1,0 +1,97 @@
+[data-theme="1"]{
+  --head:#193f30;--logo:#f0d697;--panel:#2b1710;--nav:#f5ddb3;--accent:#e6c480;--action:#30200e;
+  --wall:#28160e;--ink:#f1daaa;--board:#613725;--surface:url("assets/dark.jpg")
+}
+[data-theme="1"] header{border-block:4px double #b79356}
+[data-theme="1"] main,[data-theme="1"] aside{background:linear-gradient(#200c04ad,#170903cf),url("assets/dark.jpg") center/100% 180px}
+[data-theme="1"] section{background:#140a0599;box-shadow:inset 0 20px 50px #000b;border-inline:9px ridge #633c29}
+[data-theme="1"] section h2{text-align:center;padding:9px;font-size:19px;letter-spacing:2px;text-transform:uppercase;background:url("assets/dark.jpg") center/cover;border:4px ridge #784b36}
+[data-theme="1"] .row{padding-top:32px}
+[data-theme="2"]{
+  --head:#0c2332;--logo:#e9c581;--panel:#102a38;--nav:#e8d4a1;--accent:#ebc572;--action:#152634;
+  --wall:#122d41;--ink:#f4deac;--board:#183343;--surface:linear-gradient(#dfba70 8%,#193747 12% 89%,#b09256 90%)
+}
+[data-theme="2"] header,[data-theme="2"] aside{border:5px double #bd9a5f}
+[data-theme="2"] .row{border:5px double #bd9a5f;border-bottom:none;border-radius:70px 70px 0 0;margin-top:12px;padding-top:38px;background:radial-gradient(ellipse at 50% 0%,#edc47545,transparent 65%),#091927;box-shadow:inset 0 6px 22px #0008}
+[data-theme="2"] section h2{text-align:center}
+[data-theme="2"] section h2:before,[data-theme="2"] section h2:after{content:" ✦ ";color:#d0aa60}
+[data-theme="3"]{
+  --head:white;--logo:#171717;--panel:#fafafa;--nav:#111;--accent:#d11915;--wall:white;--ink:#141414;
+  --display:Arial,sans-serif;--board:#c5c5c5;--surface:linear-gradient(#eee,#bbb)
+}
+[data-theme="3"] aside{border-right:1px solid #ccc}
+[data-theme="3"] h1,[data-theme="3"] h2,[data-theme="6"] h2{font-weight:900;text-transform:uppercase;letter-spacing:-1px}
+[data-theme="3"] h2,[data-theme="6"] h2{border-bottom:1px solid;padding-bottom:8px}
+[data-theme="3"] h2 small{color:#d11915}
+[data-theme="3"] main,[data-theme="8"] main{background:none}
+[data-theme="3"] button,[data-theme="6"] button{border-radius:3px}
+[data-theme="4"] main{background:radial-gradient(ellipse at 15% 0%,#e3ebd5aa,transparent 75%),linear-gradient(115deg,#fff0 55%,#142d1a21)}
+@media(min-width:1100px){
+  [data-theme="4"] main{position:relative;isolation:isolate}
+  [data-theme="4"] main:before{content:"";position:absolute;inset:0 0 auto auto;width:23%;aspect-ratio:1.12;background:url("assets/leaves.jpg") top/cover;mask-image:linear-gradient(to right,transparent,#000 18%),linear-gradient(black 60%,transparent);mask-composite:intersect;z-index:-1}
+  [data-theme="4"] #view{margin-left:12px}
+}
+[data-theme="5"]{
+  --head:#935535;--logo:#fff4cb;--panel:#804226;--nav:#fff4cb;--accent:#486633;--wall:#dc9d61;--ink:#412011;
+  --display:"Courier New",monospace;--board:#874022;--surface:linear-gradient(#efad6a 15%,#984622 15% 80%,#572811 80%);
+  font-family:var(--display);font-weight:bold
+}
+[data-theme="5"] button,[data-theme="5"] .search,[data-theme="5"] .row{border-radius:0;box-shadow:0 0 0 2px #4b2819,3px 4px #4b2819}
+[data-theme="5"] nav button{box-shadow:none}
+[data-theme="5"] h1,[data-theme="5"] h2{font-weight:900;text-shadow:2px 2px #efbd87}
+[data-theme="5"] .row{background:repeating-linear-gradient(90deg,#a7603b 0 39px,#945335 39px 41px);border:6px solid #ba7541;border-bottom:none;box-shadow:inset 0 7px #6e321e,0 0 0 3px #542815;margin-top:16px;padding-top:35px}
+[data-theme="5"] img{image-rendering:pixelated}
+[data-theme="6"]{
+  --head:#212223;--logo:#f5f5f5;--panel:#303033;--nav:#eee;--accent:#ff791c;--action:#1c120c;--wall:#b6b4af;--ink:#181818;
+  --display:Arial,sans-serif;--board:#242729;--surface:linear-gradient(#585856,#27292b 50%,#333)
+}
+[data-theme="6"] main{background:linear-gradient(120deg,#ffffff5c,#0001),url("assets/cement.jpg") 50% 50%/cover}
+[data-theme="6"] aside{border:6px ridge #565656}
+#inspector{display:none}
+@media(min-width:1180px){
+  [data-theme="6"] .layout:has(#inspector:not([hidden])){grid-template-columns:var(--side) minmax(0,1fr) var(--side)}
+  [data-theme="6"] main{padding-inline:2.5vw;--book:13vw}
+  #inspector{display:block;background:#252525;color:#eee;padding:28px 18px;border:6px ridge #565656;overflow-wrap:anywhere}
+  #inspector h3{margin:0 0 32px}
+  #inspector img{display:block;width:75%;margin:20px auto 36px;transform:rotate(7deg);box-shadow:3px 1px #99896f,9px 7px #0006}
+}
+[data-theme="6"] .row:after{border-inline:10px ridge #515151}
+[data-theme="6"] h2{border-image:linear-gradient(90deg,#fc6e11 14%,#333 14%) 1;border-width:3px}
+[data-theme="7"]{
+  --head:#fff9ed;--logo:#423449;--panel:#f6effe;--nav:#463652;--accent:#ffb997;--action:#452a37;
+  --wall:#ffdfd3;--ink:#463652;--display:"Trebuchet MS",sans-serif
+}
+[data-theme="7"] main{background:linear-gradient(120deg,#e2d9ff,#ffe6cd,#eccff1)}
+[data-theme="7"] .row{border:14px solid #fff1db;border-radius:24px;background:#eac5ac;box-shadow:inset 0 9px 20px #834a3659,0 12px 18px #71395724;margin:16px 0 0;padding-inline:16px}
+[data-theme="7"] .row:before,[data-theme="7"] .row:after{content:none}
+[data-theme="7"] button:not(.volume){border-radius:20px}
+[data-theme="7"] nav .active{background:#dfd3f5}
+[data-theme="8"]{
+  --head:#fffdf0;--logo:#25231e;--panel:#f4f1e2;--nav:#191711;--accent:#282721;--wall:#fbf8e9;--ink:#292921;
+  --board:#d8d5c6;--surface:repeating-linear-gradient(2deg,#faf7e7 0 4px,#c5c0aa 5px 6px);font-family:Georgia,serif
+}
+[data-theme="8"] .volume{filter:grayscale(1) sepia(.24) contrast(1.25);box-shadow:2px 1px #e8e6da,3px 2px #181714,5px 4px #959588}
+[data-theme="8"] .row:after{border:2px solid;border-radius:1% 8% 3% 5%;box-shadow:6px 6px #0002}
+[data-theme="8"] aside,[data-theme="8"] header{border:1px solid}
+[data-theme="9"]{
+  --head:#faf9f2;--logo:#343227;--panel:#eeeadd;--nav:#464334;--accent:#484739;--wall:#f7f4e9;--ink:#413f33;
+  --board:#d4ba91;--surface:linear-gradient(#fff3cf88,#f5d9b698),url("assets/wood.jpg")
+}
+[data-theme="9"] main{background:linear-gradient(125deg,#fff9 10%,#fff1 22%,#fff9 34%,#aaa2 45%,#fff7 58%,transparent 70%)}
+[data-theme="9"] .volume{filter:sepia(.38) saturate(.65);box-shadow:3px 0 #ded3bd,16px -7px 22px #6c482c40}
+[data-theme="9"] .prop{width:calc(var(--book)*.5);filter:saturate(.45)}
+[data-theme="10"]{
+  --head:#0c1b30;--logo:#e3f6ff;--panel:#121f35;--nav:#d4e8f9;--accent:#b4e6ff;--action:#12243d;
+  --wall:#051027;--ink:#e6f5ff;--display:"Segoe UI",sans-serif;--board:#61cbff88;
+  --surface:linear-gradient(#d6fdff,#66caff77 15%,#b5edff22 75%,#91e0ff)
+}
+[data-theme="10"] main{
+  background:radial-gradient(ellipse at 40% 35%,#34589870,transparent 53%),radial-gradient(ellipse at 65% 62%,#63488a4a,transparent 45%),radial-gradient(#fff9 .7px,transparent 1px) 0 0/67px 71px,radial-gradient(#91d8ff88 1px,transparent 1.5px) 0 0/113px 157px
+}
+[data-theme="10"] .row:after{box-shadow:0 3px 16px #6bd9ff77,inset 0 0 5px #a8f2ff;border:1px solid #bcfcff}
+[data-theme="10"] aside{border-right:1px solid #a2dcff42}
+/* En vista Lista la fila es una lista compacta, no una repisa, también en estos temas. */
+[data-theme="1"] .list .row,
+[data-theme="2"] .list .row,
+[data-theme="5"] .list .row,
+[data-theme="7"] .list .row{padding:15px 0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}

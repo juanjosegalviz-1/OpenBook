@@ -1,0 +1,34 @@
+# Copia local de la biblioteca (PDF, apuntes, audio y manifiesto)
+datos-openbook/
+
+# Archivos personales o generados que no deben publicarse
+*.pdf
+*.wav
+*.zip
+*.mp4
+*.log
+*.tmp
+~$*
+dist/
+node_modules/
+
+# Portadas de muestra antiguas sin referencias en la aplicación
+assets/1984.jpg
+assets/aleph.jpg
+assets/cien.jpg
+assets/cron.jpg
+assets/detect.jpg
+assets/don.jpg
+assets/ensayo.jpg
+assets/fic.jpg
+assets/meta.jpg
+assets/night.jpg
+assets/pedro.jpg
+assets/quij.jpg
+assets/ray.jpg
+assets/sombra.jpg
+
+# Metadatos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

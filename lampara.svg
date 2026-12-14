@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs>
+<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#FFD98C" stop-opacity="0.22"/>
+  <stop offset="0.55" stop-color="#FFD98C" stop-opacity="0.08"/>
+  <stop offset="1" stop-color="#FFD98C" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFE1A8" stop-opacity="0.3"/>
+  <stop offset="0.45" stop-color="#FFD894" stop-opacity="0.13"/>
+  <stop offset="1" stop-color="#FFD894" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="goldFrame" x1="0.1" y1="0" x2="0.75" y2="1">
+  <stop offset="0" stop-color="#F8E4A8"/>
+  <stop offset="0.22" stop-color="#E0BE72"/>
+  <stop offset="0.5" stop-color="#C29A4C"/>
+  <stop offset="0.78" stop-color="#96702B"/>
+  <stop offset="1" stop-color="#6F511B"/>
+</linearGradient>
+<linearGradient id="goldBand" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#FFF3C8"/>
+  <stop offset="0.12" stop-color="#F0D692"/>
+  <stop offset="0.38" stop-color="#D2AE60"/>
+  <stop offset="0.62" stop-color="#B0883C"/>
+  <stop offset="0.85" stop-color="#886326"/>
+  <stop offset="1" stop-color="#6A4C19"/>
+</linearGradient>
+<linearGradient id="goldRod" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#6E521C"/>
+  <stop offset="0.18" stop-color="#A9802F"/>
+  <stop offset="0.42" stop-color="#EBD184"/>
+  <stop offset="0.55" stop-color="#FFF0BE"/>
+  <stop offset="0.75" stop-color="#CFA950"/>
+  <stop offset="1" stop-color="#6B4E1A"/>
+</linearGradient>
+<radialGradient id="baseTop" cx="0.4" cy="0.35" r="0.7">
+  <stop offset="0" stop-color="#FFEFB8"/>
+  <stop offset="0.3" stop-color="#E2C273"/>
+  <stop offset="0.65" stop-color="#B78F3F"/>
+  <stop offset="1" stop-color="#7C5B1F"/>
+</radialGradient>
+<linearGradient id="baseBody" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#5E4517"/>
+  <stop offset="0.16" stop-color="#9A742C"/>
+  <stop offset="0.42" stop-color="#D9B667"/>
+  <stop offset="0.58" stop-color="#C09A48"/>
+  <stop offset="0.82" stop-color="#8A6524"/>
+  <stop offset="1" stop-color="#543C12"/>
+</linearGradient>
+<radialGradient id="glass" cx="0.5" cy="1.02" r="1.02">
+  <stop offset="0" stop-color="#C9F0D2"/>
+  <stop offset="0.16" stop-color="#8ACCA0"/>
+  <stop offset="0.34" stop-color="#4E9E72"/>
+  <stop offset="0.55" stop-color="#27714E"/>
+  <stop offset="0.78" stop-color="#11462F"/>
+  <stop offset="1" stop-color="#08291D"/>
+</radialGradient>
+<radialGradient id="bulb" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#FFFBDE"/>
+  <stop offset="0.35" stop-color="#FFE9A8" stop-opacity="0.9"/>
+  <stop offset="0.7" stop-color="#FFD888" stop-opacity="0.35"/>
+  <stop offset="1" stop-color="#FFD888" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="glassVig" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#021A10" stop-opacity="0.55"/>
+  <stop offset="0.42" stop-color="#021A10" stop-opacity="0.1"/>
+  <stop offset="1" stop-color="#021A10" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="finialG" cx="0.36" cy="0.3" r="0.75">
+  <stop offset="0" stop-color="#FFF6CE"/>
+  <stop offset="0.3" stop-color="#E7CC82"/>
+  <stop offset="0.65" stop-color="#B88F40"/>
+  <stop offset="1" stop-color="#6C4E18"/>
+</radialGradient>
+<linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#E8CC84"/>
+  <stop offset="0.5" stop-color="#B18A3E"/>
+  <stop offset="1" stop-color="#6A4C18"/>
+</linearGradient>
+<clipPath id="glassClip">
+  <path d="M35 106 L35 83 C35 60 55 48.5 100 48.5 C145 48.5 165 60 165 83 L165 106 Z"/>
+</clipPath>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3"/>
+</filter>
+<filter id="tiny" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="0.8"/>
+</filter>
+</defs>
+
+<!-- ambient light -->
+<ellipse cx="100" cy="98" rx="84" ry="52" fill="url(#halo)"/>
+<path d="M24 115 L176 115 L190 198 L10 198 Z" fill="url(#cone)"/>
+
+<!-- cast shadow -->
+<ellipse cx="100" cy="198.6" rx="57" ry="3.6" fill="#2A1B0C" opacity="0.3" filter="url(#soft)"/>
+
+<!-- shade: brass frame -->
+<path d="M30 111 L30 82 C30 56 52 44 100 44 C148 44 170 56 170 82 L170 111 Z" fill="url(#goldFrame)" stroke="#5C4213" stroke-width="0.8"/>
+<!-- glass -->
+<path d="M35 106 L35 83 C35 60 55 48.5 100 48.5 C145 48.5 165 60 165 83 L165 106 Z" fill="url(#glass)"/>
+<g clip-path="url(#glassClip)">
+  <ellipse cx="100" cy="114" rx="46" ry="30" fill="url(#bulb)"/>
+  <ellipse cx="100" cy="105" rx="24" ry="12" fill="#FFF6CE" opacity="0.6" filter="url(#tiny)"/>
+  <ellipse cx="100" cy="101" rx="10" ry="4.4" fill="#FFFDF2" opacity="0.55" filter="url(#tiny)"/>
+  <path d="M52 46 L74 46 L52 108 L36 108 Z" fill="#FFFFFF" opacity="0.07"/>
+  <path d="M78 46 L86 46 L64 108 L56 108 Z" fill="#FFFFFF" opacity="0.05"/>
+  <path d="M126 46 L132 46 L112 108 L106 108 Z" fill="#FFFFFF" opacity="0.03"/>
+  <path d="M40.6 98 L40.6 84 C40.6 65 56 54 88 51.4" fill="none" stroke="#DFFFE8" stroke-opacity="0.2" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="30" y="44" width="140" height="66" fill="url(#glassVig)"/>
+  <!-- inner light spill along the band -->
+  <ellipse cx="100" cy="103" rx="44" ry="8" fill="#C7F2CF" opacity="0.22" filter="url(#soft)"/>
+</g>
+<!-- glass top edge glint -->
+<path d="M38 82 C38 62 57 51 100 51 C142 51 162 62 162 82" fill="none" stroke="#EFFFE9" stroke-opacity="0.18" stroke-width="1.2"/>
+
+<!-- yoke and stem -->
+<path d="M100 126 C96 122 91 119 85 117" fill="none" stroke="url(#goldRod)" stroke-width="4" stroke-linecap="round"/>
+<path d="M100 126 C104 122 109 119 115 117" fill="none" stroke="url(#goldRod)" stroke-width="4" stroke-linecap="round"/>
+<rect x="92.4" y="112.4" width="15.2" height="9" rx="2.2" fill="url(#goldRod)" stroke="#5C4113" stroke-width="0.6"/>
+<rect x="94.4" y="114" width="11.2" height="2" rx="1" fill="#FFF0BC" opacity="0.5"/>
+<ellipse cx="100" cy="125" rx="9" ry="3.4" fill="url(#goldRod)" stroke="#5C4113" stroke-width="0.6"/>
+<path d="M96.4 127.6 L103.6 127.6 L102.8 137 L97.2 137 Z" fill="url(#goldRod)"/>
+<path d="M97.6 129 L98.8 129 L98.2 136 L97.4 136 Z" fill="#FFF1BE" opacity="0.45"/>
+<ellipse cx="100" cy="140.2" rx="7.4" ry="5" fill="url(#finialG)" stroke="#5C4113" stroke-width="0.6"/>
+<ellipse cx="99" cy="138.6" rx="2.6" ry="1.6" fill="#FFF8D8" opacity="0.55"/>
+<ellipse cx="100" cy="144.8" rx="4.4" ry="2.6" fill="url(#goldRod)" stroke="#5C4113" stroke-width="0.5"/>
+<path d="M97.4 147 L102.6 147 L101.4 172 L98.6 172 Z" fill="url(#goldRod)"/>
+<path d="M98.2 149 L99.4 149 L98.4 170 L97.6 170 Z" fill="#FFF1BE" opacity="0.5"/>
+<ellipse cx="100" cy="174.6" rx="8.6" ry="3.1" fill="url(#goldRod)" stroke="#5C4113" stroke-width="0.5"/>
+<path d="M92 176 L108 176 L110.5 179.6 L89.5 179.6 Z" fill="url(#goldRod)" stroke="#5C4113" stroke-width="0.5"/>
+
+<!-- base -->
+<path d="M52 179 L148 179 L153 190 C153.6 196 151 199.4 146 199.4 L54 199.4 C49 199.4 46.4 196 47 190 Z" fill="url(#baseBody)" stroke="#4E3810" stroke-width="0.8"/>
+<ellipse cx="100" cy="179.4" rx="48" ry="8.2" fill="url(#baseTop)"/>
+<ellipse cx="100" cy="179.4" rx="39" ry="6" fill="none" stroke="#6B4D18" stroke-opacity="0.5" stroke-width="0.8"/>
+<ellipse cx="100" cy="179.4" rx="30" ry="4.2" fill="#9C7327" opacity="0.18"/>
+<path d="M51 189 C68 193 132 193 149 189" fill="none" stroke="#FFE6AE" stroke-opacity="0.35" stroke-width="1.1"/>
+<path d="M49.6 191.4 C68 196 132 196 150.4 191.4" fill="none" stroke="#4A340E" stroke-opacity="0.45" stroke-width="1.4"/>
+<path d="M49 195 C67 199 133 199 151 195" fill="none" stroke="#C9A254" stroke-opacity="0.22" stroke-width="1"/>
+<ellipse cx="100" cy="179.4" rx="47" ry="7.8" fill="none" stroke="#FFF0BC" stroke-opacity="0.3" stroke-width="0.9"/>
+
+<!-- bottom band -->
+<path d="M24 100 L176 100 C177.6 100 178 100.8 178 102 L178 110 C178 114.4 174 117 168 117 L32 117 C26 117 22 114.4 22 110 L22 102 C22 100.8 22.4 100 24 100 Z" fill="url(#goldBand)" stroke="#5A3F12" stroke-width="0.9"/>
+<path d="M24.5 102.2 C55 105 145 105 175.5 102.2" fill="none" stroke="#FFF6CE" stroke-opacity="0.55" stroke-width="1.2"/>
+<path d="M23 108.4 C55 111.4 145 111.4 177 108.4" fill="none" stroke="#6B4B16" stroke-opacity="0.35" stroke-width="0.9"/>
+<path d="M23 110.4 C55 113.4 145 113.4 177 110.4" fill="none" stroke="#5B3E10" stroke-opacity="0.55" stroke-width="1.1"/>
+<!-- engraving -->
+<path d="M36 105.6 C62 107.8 138 107.8 164 105.6" fill="none" stroke="#F7E2A4" stroke-opacity="0.35" stroke-width="0.7"/>
+<path d="M36 106.9 C62 109 138 109 164 106.9" fill="none" stroke="#7A571E" stroke-opacity="0.45" stroke-width="0.7"/>
+<!-- center plate -->
+<rect x="84" y="101.4" width="32" height="13.6" rx="2" fill="url(#goldRod)" stroke="#634615" stroke-width="0.7"/>
+<rect x="86.4" y="103.2" width="27.2" height="9.6" rx="1.2" fill="none" stroke="#6B4C17" stroke-opacity="0.4" stroke-width="0.6"/>
+<circle cx="100" cy="108" r="3" fill="url(#finialG)" stroke="#6A4B17" stroke-width="0.5"/>
+<path d="M98.9 106.9 L101.1 106.9" stroke="#FFF6D4" stroke-opacity="0.7" stroke-width="0.7"/>
+<!-- corner rosettes -->
+<circle cx="33" cy="108" r="3.6" fill="url(#finialG)" stroke="#6A4B17" stroke-width="0.6"/>
+<circle cx="167" cy="108" r="3.6" fill="url(#finialG)" stroke="#6A4B17" stroke-width="0.6"/>
+<circle cx="32" cy="107" r="1" fill="#FFF8DC" opacity="0.75"/>
+<circle cx="166" cy="107" r="1" fill="#FFF8DC" opacity="0.75"/>
+
+<ellipse cx="100" cy="102.4" rx="52" ry="4.4" fill="#A8E6B8" opacity="0.14" filter="url(#tiny)"/>
+<path d="M60 181 C72 184 92 185.6 112 184" fill="none" stroke="#FFF6D2" stroke-opacity="0.35" stroke-width="2"/>
+<path d="M58.6 184.4 C72 187 128 187 141.4 184.4" fill="none" stroke="#FFEFC0" stroke-opacity="0.16" stroke-width="1.4"/>
+
+<!-- crown trim + finial -->
+<path d="M30.6 81 C30.6 56.8 52.4 44.8 100 44.8 C147.6 44.8 169.4 56.8 169.4 81" fill="none" stroke="#FFF0BC" stroke-opacity="0.55" stroke-width="1.3"/>
+<path d="M31.8 83 C31.8 59.6 53 47.8 100 47.8 C147 47.8 168.2 59.6 168.2 83" fill="none" stroke="#7A571C" stroke-opacity="0.25" stroke-width="1"/>
+<rect x="93.4" y="41.2" width="13.2" height="4.4" rx="1.4" fill="url(#goldRod)" stroke="#5F4313" stroke-width="0.7"/>
+<path d="M96 41 L104 41 L102 37 L98 37 Z" fill="url(#goldRod)" stroke="#5F4313" stroke-width="0.6"/>
+<ellipse cx="100" cy="32.4" rx="5.4" ry="5.8" fill="url(#finialG)" stroke="#644614" stroke-width="0.7"/>
+<path d="M97.4 29.6 C98 28 99 27.4 100.4 27.2" fill="none" stroke="#FFFBDE" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="99" y="26.4" width="2" height="3.2" rx="1" fill="url(#goldRod)"/>
+
+<!-- warm reflections -->
+<ellipse cx="100" cy="178" rx="26" ry="4.2" fill="#FFD98C" opacity="0.22" filter="url(#soft)"/>
+<path d="M47 181 C65 185 135 185 153 181" fill="none" stroke="#FFE6B0" stroke-opacity="0.18" stroke-width="2"/>
+</svg>

@@ -1,0 +1,25 @@
+OpenBook vendor build of meSpeak 2.0.7 -- exact modification
+================================================================
+
+Shipped file: vendor/mespeak/mespeak-core.js (official minified core)
+Change: expose the existing internal setVoiceData() method so voice modules
+can be loaded from ordinary <script> files instead of XMLHttpRequest.
+
+Minified replacement (exactly one occurrence):
+
+- else{return{'speak':speak,'loadConfig':loadConfig,'loadVoice':loadVoice};}
++ else{return{'speak':speak,'loadConfig':loadConfig,'loadVoice':loadVoice,'loadVoiceData':setVoiceData};}
+
+Equivalent change in src/mespeak-core.full.js:
+
+@@ -83646,7 +83646,8 @@
+ 		return {
+ 			'speak': speak,
+ 			'loadConfig': loadConfig,
+-			'loadVoice': loadVoice
++			'loadVoice': loadVoice,
++			'loadVoiceData': setVoiceData
+ 		};
+
+No other changes were made to the engine, configuration data, or voices.
+The full text of the GNU GPL v3 is in ../LICENSE.txt.

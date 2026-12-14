@@ -1,0 +1,14 @@
+{
+  "name": "openbook-library-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA funcional reproducible de la biblioteca de OpenBook en Chrome real y aislado",
+  "scripts": {
+    "fixtures": "node make-fixtures.cjs",
+    "test": "node library.cjs",
+    "test:headed": "node library.cjs --headed"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

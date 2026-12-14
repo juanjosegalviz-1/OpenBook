@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: blob: data:; script-src 'self' file: blob: 'wasm-unsafe-eval'; worker-src 'self' file: blob:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; media-src 'self' file: data: blob:; font-src 'self' file: data: blob:; connect-src 'self' file: data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>OpenBook · Mi biblioteca</title>
+<link rel="icon" href="assets/openbook.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="themes.css">
+<link rel="stylesheet" href="notes.css">
+<link rel="stylesheet" href="objects.css">
+<link rel="stylesheet" href="study.css">
+<body data-theme="4">
+<header>
+  <strong><i data-icon="book"></i>OpenBook</strong>
+  <label class="search"><i data-icon="search"></i><input type="search" id="query" placeholder="Buscar por título o autor" aria-label="Buscar por título o autor"></label>
+  <button id="themes"><i data-icon="palette"></i>Temas</button>
+  <button class="primary" id="add"><i data-icon="plus"></i>Añadir PDF</button>
+</header>
+<div class="layout">
+  <aside>
+    <nav id="filters"></nav>
+    <button id="newShelf"><i data-icon="plus"></i>Nuevo estante</button>
+    <footer><button id="connectFolder" title="Guardar una copia de la base local en la carpeta del proyecto"><i data-icon="drive"></i><span>Vincular carpeta</span></button></footer>
+  </aside>
+  <main>
+    <div class="bar">
+      <h1>Mi biblioteca</h1>
+      <span id="total"></span>
+      <button id="view"></button>
+    </div>
+    <div id="library"></div>
+  </main>
+  <div id="inspector" hidden></div>
+</div>
+<dialog id="chooser">
+  <div class="bar"><h2>Temas de biblioteca</h2><button class="close" aria-label="Cerrar">×</button></div>
+  <p>Elige el ambiente de tus estantes. Tus libros seguirán en su lugar.</p>
+  <div id="gallery"></div>
+</dialog>
+<dialog id="editor">
+  <div class="bar"><h2>Editar libro</h2><button class="close" aria-label="Cerrar">×</button></div>
+  <form id="details">
+    <label id="upload">Archivo PDF<input type="file" id="pdf" accept=".pdf,application/pdf"></label>
+    <div class="preview">
+      <img id="cover" alt="Portada" hidden>
+      <div><p id="coverStatus"></p>
+      <label class="pick">Cambiar portada<input type="file" id="image" accept="image/png,image/webp,image/jpeg"></label>
+      <button type="submit" id="openPdf" class="primary">Abrir editor de notas</button></div>
+    </div>
+    <label>Título<input id="title" required maxlength="160"></label>
+    <label>Autor<input id="author" maxlength="120"></label>
+    <div class="pair">
+      <label>Estante<select id="shelf"></select></label>
+      <label>Categoría<input list="categories" id="category" maxlength="50" required></label>
+      <datalist id="categories"></datalist>
+    </div>
+    <label>Posición<select id="pose"><option value="face">Portada</option><option value="spine">Lomo</option><option value="flat">Apilado</option></select></label>
+    <label>Altura<input type="range" min="65" max="100" id="height"></label>
+    <div class="bar"><button type="button" id="remove">Quitar libro</button><button class="primary" id="save">Guardar</button></div>
+  </form>
+</dialog>
+<dialog id="shelfDialog">
+  <div class="bar"><h2>Nuevo estante</h2><button class="close" aria-label="Cerrar">×</button></div>
+  <form id="createShelf"><label>Nombre<input required id="shelfName" maxlength="45"></label><button class="primary">Crear estante</button></form>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<div id="dropzone" hidden><div><strong>Suelta tu PDF aquí</strong><span>Se guardará en tu biblioteca local con su portada</span></div></div>
+<div id="studio" hidden></div>
+<script src="vendor/pdf-cover.js"></script>
+<script src="snap.js"></script>
+<script src="audio-export.js"></script>
+<script src="follow.js"></script>
+<script src="reading-bar.js"></script>
+<script src="local-translator.js"></script>
+<script src="voice.js"></script>
+<script src="project-db.js"></script>
+<script src="objects.js"></script>
+<script src="study.js"></script>
+<script src="ocr.js"></script>
+<script src="export-notes.js"></script>
+<script src="notes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

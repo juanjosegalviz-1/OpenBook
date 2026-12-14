@@ -1,0 +1,113 @@
+# Lista permitida de publicacion de OpenBook.
+# Un archivo por linea, relativo a la raiz del repositorio. Solo se empaqueta
+# lo aqui enumerado; no se admiten comodines, datos personales, .git, pruebas,
+# dist/ ni portadas demo sin uso.
+#
+# --- Aplicacion (HTML, CSS, JS y graficos de la biblioteca) ---
+index.html
+app.js
+audio-export.js
+export-notes.js
+follow.js
+local-translator.js
+notes.js
+objects.js
+ocr.js
+project-db.js
+reading-bar.js
+snap.js
+study.js
+voice.js
+notes.css
+objects.css
+study.css
+style.css
+themes.css
+gato.svg
+globo.svg
+lampara.svg
+planta.svg
+#
+# --- Recursos visuales usados por la biblioteca ---
+assets/01-400.jpg
+assets/02-400.jpg
+assets/03-400.jpg
+assets/04-400.jpg
+assets/05-400.jpg
+assets/06-400.jpg
+assets/07-400.jpg
+assets/08-400.jpg
+assets/09-400.jpg
+assets/10-400.jpg
+assets/cement.jpg
+assets/dark.jpg
+assets/leaves.jpg
+assets/wood.jpg
+assets/openbook.ico
+assets/openbook.svg
+#
+# --- Documentacion y avisos legales ---
+README.md
+THIRD-PARTY-NOTICES.md
+INSTALACION-WINDOWS.md
+#
+# --- PDF.js (portadas y miniaturas) ---
+vendor/pdf-cover.js
+vendor/pdfjs/LICENSE
+vendor/pdfjs/NOTICE.md
+vendor/pdfjs/pdf.min.js
+vendor/pdfjs/pdf.worker.min.js
+#
+# --- pdf-lib (exportacion de notas) y licencias de sus dependencias incluidas ---
+vendor/pdf-lib/NOTICE.md
+vendor/pdf-lib/LICENSE.md
+vendor/pdf-lib/LICENSE-pako-zlib.txt
+vendor/pdf-lib/LICENSE-pako.txt
+vendor/pdf-lib/LICENSE-standard-fonts.md
+vendor/pdf-lib/LICENSE-tslib.txt
+vendor/pdf-lib/LICENSE-upng.txt
+vendor/pdf-lib/pdf-lib.min.js
+#
+# --- OCR local: Tesseract.js, nucleos, idiomas y licencias ---
+vendor/ocr/NOTICE.md
+vendor/ocr/README.md
+vendor/ocr/worker-source.js
+vendor/ocr/worker.min.js
+vendor/ocr/worker.min.js.LICENSE.txt
+vendor/ocr/core/tesseract-core-simd-lstm.wasm.js
+vendor/ocr/core/tesseract-core-lstm.wasm.js
+vendor/ocr/lang/eng.js
+vendor/ocr/lang/spa.js
+vendor/ocr/LICENSE-leptonica.txt
+vendor/ocr/LICENSE-tessdata.txt
+vendor/ocr/LICENSE-tesseract.js-core.txt
+vendor/ocr/LICENSE-tesseract.js.txt
+vendor/ocr/LICENSE-tesseract.txt
+vendor/ocr/LICENSE-third-party.txt
+#
+# --- Traduccion local ingles -> espanol (Bergamot / Firefox Translations) ---
+vendor/translation/NOTICE.md
+vendor/translation/LICENSE-MPL-2.0.txt
+vendor/translation/model-metadata.json
+vendor/translation/bergamot-translator-worker.js
+vendor/translation/assets/glue.js
+vendor/translation/assets/lex-en-es.js
+vendor/translation/assets/model-en-es.js
+vendor/translation/assets/vocab-en-es.js
+vendor/translation/assets/wasm.js
+#
+# --- Sintesis de voz local: meSpeak / eSpeak ---
+# Se excluye vendor/mespeak/src/ (fuente de desarrollo y parche, no necesario en ejecucion).
+vendor/mespeak/COPYING
+vendor/mespeak/LICENSE.txt
+vendor/mespeak/NOTICE.md
+vendor/mespeak/mespeak-core.js
+vendor/mespeak/voices/de.js
+vendor/mespeak/voices/en-us.js
+vendor/mespeak/voices/en.js
+vendor/mespeak/voices/es-la.js
+vendor/mespeak/voices/es.js
+vendor/mespeak/voices/fr.js
+vendor/mespeak/voices/it.js
+vendor/mespeak/voices/pt-pt.js
+vendor/mespeak/voices/pt.js

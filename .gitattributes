@@ -1,0 +1,11 @@
+# Conserva los bytes exactos de todos los archivos del repositorio:
+# sin conversión automática de finales de línea (LF/CRLF), incluso con
+# core.autocrlf=true. Los recursos vendorizados y las licencias con hashes
+# deben coincidir byte a byte con el workspace y con la release.
+* -text
+
+# Recursos binarios: sin diff textual ni conversión.
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ico binary
