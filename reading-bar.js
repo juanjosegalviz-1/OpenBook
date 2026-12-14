@@ -26,7 +26,7 @@ window.readingBar = function(panel, pref, save, actions) {
   const overlay=document.createElement('div')
   overlay.className='read-overlay'
   overlay.setAttribute('aria-hidden','true')
-  let current, word, dragging=false
+  let current, word, dragging=false, originalCopy=null
   for(const key of ['Prev','Back','Pause','Forward','Next','Rate','Settings','Stop'])
     $(key).onclick=()=>actions[key]()
   slider.oninput=()=>{dragging=true}
@@ -50,6 +50,13 @@ window.readingBar = function(panel, pref, save, actions) {
     }
   }
   settings()
+  function watchOriginal(host){
+    const next=host?.querySelector?.('.sn-original-copy')||null
+    if(next===originalCopy)return
+    if(originalCopy)resize.unobserve(originalCopy)
+    originalCopy=next
+    if(next)resize.observe(next)
+  }
   function draw(scroll=true){
     if(!current)return
     const {page,map,start,end}=current
@@ -58,6 +65,7 @@ window.readingBar = function(panel, pref, save, actions) {
     const layer=wrap.querySelector(map.pair?'.sn-translated-copy':'.sn-text-layer')
     if(!layer)return
     const host=map.pair?layer.parentElement:wrap
+    watchOriginal(map.pair?host:null)
     const bounds=host.getBoundingClientRect()
     const group=document.createDocumentFragment()
     function mark(a,b,active){
@@ -90,7 +98,11 @@ window.readingBar = function(panel, pref, save, actions) {
       stage.scrollLeft+=first.left-box.left-box.width/4
   }
   const observer=new MutationObserver(()=>draw(!!current?.map.pair))
-  const resize=new ResizeObserver(()=>draw(false))
+  const resize=new ResizeObserver(entries=>{
+    if(!current)return
+    const originalChanged=entries.some(entry=>entry.target===originalCopy)
+    draw(originalChanged?!!current.map.pair:false)
+  })
   function highlight(cue,options){
     current=cue
     word=null
@@ -103,6 +115,7 @@ window.readingBar = function(panel, pref, save, actions) {
     }
     observer.disconnect()
     resize.disconnect()
+    originalCopy=null
     const wrap=stage.querySelector(`[data-page="${cue.page}"]`)
     const layer=cue.map.pair?wrap:wrap?.querySelector('.sn-text-layer')
     if(layer)observer.observe(layer,{childList:true})
@@ -137,6 +150,7 @@ window.readingBar = function(panel, pref, save, actions) {
     current=word=null
     observer.disconnect()
     resize.disconnect()
+    originalCopy=null
     overlay.remove()
     bar.hidden=true
   }
